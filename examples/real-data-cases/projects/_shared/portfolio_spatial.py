@@ -206,7 +206,7 @@ def _svg_map(path: Path, tracts: list[dict[str, Any]], hubs: list[str], source: 
     )
 
 
-def load_spatial_tracts(project_root: Path) -> list[dict[str, Any]]:
+def load_spatial_tracts(project_root: Path) -> tuple[int, list[dict[str, Any]]]:
     """Build the tract measurements shared by the original and outage analyses."""
     source_rows = read_csv(project_root / "data/processed/analysis.csv")
     tracts = []
@@ -264,7 +264,7 @@ def load_spatial_tracts(project_root: Path) -> list[dict[str, Any]]:
                 "rent_to_income_proxy": rent_burden_proxy,
             }
         )
-    return tracts
+    return len(source_rows), tracts
 
 
 def analyze_spatial(project_root: Path) -> dict[str, Any]:
@@ -279,7 +279,7 @@ def analyze_spatial(project_root: Path) -> dict[str, Any]:
         raise ValueError(
             "Spatial rent-to-income missingness policy differs from the reviewed route."
         )
-    tracts = load_spatial_tracts(project_root)
+    source_count, tracts = load_spatial_tracts(project_root)
     poverty_z = _standardize([row["poverty_rate"] for row in tracts])
     transit_z = _standardize([row["transit_share"] for row in tracts])
     for index, row in enumerate(tracts):
@@ -491,7 +491,7 @@ def analyze_spatial(project_root: Path) -> dict[str, Any]:
     result = {
         "project_id": "spatial-equity-planning",
         "data": {
-            "tracts_in_source": len(source_rows),
+            "tracts_in_source": source_count,
             "tracts_analyzed": len(tracts),
             "composite_need_complete_case_tracts": len(primary_composite_tracts),
             "rent_to_income_proxy_missing_tracts": (

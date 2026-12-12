@@ -1,6 +1,7 @@
 {
   "scoreable_tracts": 1495,
-  "source_tracts": 1597,
+  "source_tracts": 1620,
+  "eligible_tracts": 1597,
   "options": 476,
   "admissible": 252,
   "intact_retention_floor": 0.95,

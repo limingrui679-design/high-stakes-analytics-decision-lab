@@ -27,7 +27,7 @@ def score_plan(plan, masks, weights):
 def main(check):
     published = json.loads((PROJECT / "outputs/results.json").read_text())
     strategies = published["location_allocation"]["strategies"]
-    raw = load_spatial_tracts(PROJECT)
+    source_count, raw = load_spatial_tracts(PROJECT)
     scored = _score_composite_need(raw, missing_fill=None)
     coords = {row["geoid"]: (row["latitude"], row["longitude"]) for row in raw}
     centers = [r["geoid"] for r in sorted(scored, key=lambda row: -row["composite_need"])[:100]]
@@ -95,7 +95,8 @@ def main(check):
     writer.writerows(rows)
     search = dict(
         scoreable_tracts=len(scored),
-        source_tracts=len(raw),
+        source_tracts=source_count,
+        eligible_tracts=len(raw),
         options=len(options),
         admissible=len(eligible),
         intact_retention_floor=0.95,
