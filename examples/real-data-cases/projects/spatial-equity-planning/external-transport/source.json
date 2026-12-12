@@ -1,0 +1,10 @@
+{
+  "publisher": "Centers for Disease Control and Prevention",
+  "product": "PLACES: Census Tract Data (GIS Friendly Format), 2025 release",
+  "url": "https://data.cdc.gov/resource/yjkw-uj5s.json?%24select=countyfips%2Ctractfips%2Ctotalpopulation%2Ctotalpop18plus%2Clacktrpt_crudeprev%2Cgeolocation&%24where=stateabbr%3D%27MA%27&%24limit=10000&%24order=tractfips",
+  "landing_page": "https://data.cdc.gov/d/yjkw-uj5s",
+  "sha256": "a192e586100e7c2e27fec1d9569fe3f282de388e702963d89f00d59170750c88",
+  "records": 1597,
+  "accessed": "2026-12-12",
+  "unit": "tract-level model-based prevalence among adults"
+}

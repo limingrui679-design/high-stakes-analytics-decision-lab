@@ -10,6 +10,9 @@ Five nominal sites can depend heavily on one location. At a 10 km radius, closin
 
 ## Explore the evidence
 
+[Evaluate all four frozen plans using CDC transportation hardship →](https://limingrui679-design.github.io/high-stakes-analytics-decision-lab/demo/transport.html) · [Source and study](examples/real-data-cases/projects/spatial-equity-planning/external-transport/)
+
+
 | Goal | Entry point |
 |---|---|
 | Compare 30 published cases and their inputs | [Case catalogue](examples/real-data-cases/README.md) · [Project guide](PROJECT_GUIDE.md) |
