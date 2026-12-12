@@ -81,6 +81,8 @@ jobs:
         uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
         with:
           python-version: ${{ matrix.python-version }}
+      - name: Check Massachusetts single-closure replay
+        run: python examples/real-data-cases/projects/spatial-equity-planning/site-continuity/replay.py --check
       - name: Rebuild and compare all thirty projects
         run: python scripts/verify_portfolio_reproducibility.py
 

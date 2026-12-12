@@ -206,18 +206,8 @@ def _svg_map(path: Path, tracts: list[dict[str, Any]], hubs: list[str], source: 
     )
 
 
-def analyze_spatial(project_root: Path) -> dict[str, Any]:
-    config = load_json(project_root / "config.json")
-    missing_policy = config["parameters"]["rent_to_income_missing_policy"]
-    expected_policy = {
-        "primary": "complete_case_for_composite_need",
-        "sensitivity": "observed_proxy_median_imputation",
-        "legacy_zero_fill": "audit_only_not_used_for_decision",
-    }
-    if missing_policy != expected_policy:
-        raise ValueError(
-            "Spatial rent-to-income missingness policy differs from the reviewed route."
-        )
+def load_spatial_tracts(project_root: Path) -> tuple[int, list[dict[str, Any]]]:
+    """Build the tract measurements shared by the original and outage analyses."""
     source_rows = read_csv(project_root / "data/processed/analysis.csv")
     tracts = []
     for row in source_rows:
@@ -274,6 +264,22 @@ def analyze_spatial(project_root: Path) -> dict[str, Any]:
                 "rent_to_income_proxy": rent_burden_proxy,
             }
         )
+    return len(source_rows), tracts
+
+
+def analyze_spatial(project_root: Path) -> dict[str, Any]:
+    config = load_json(project_root / "config.json")
+    missing_policy = config["parameters"]["rent_to_income_missing_policy"]
+    expected_policy = {
+        "primary": "complete_case_for_composite_need",
+        "sensitivity": "observed_proxy_median_imputation",
+        "legacy_zero_fill": "audit_only_not_used_for_decision",
+    }
+    if missing_policy != expected_policy:
+        raise ValueError(
+            "Spatial rent-to-income missingness policy differs from the reviewed route."
+        )
+    source_count, tracts = load_spatial_tracts(project_root)
     poverty_z = _standardize([row["poverty_rate"] for row in tracts])
     transit_z = _standardize([row["transit_share"] for row in tracts])
     for index, row in enumerate(tracts):
@@ -485,7 +491,7 @@ def analyze_spatial(project_root: Path) -> dict[str, Any]:
     result = {
         "project_id": "spatial-equity-planning",
         "data": {
-            "tracts_in_source": len(source_rows),
+            "tracts_in_source": source_count,
             "tracts_analyzed": len(tracts),
             "composite_need_complete_case_tracts": len(primary_composite_tracts),
             "rent_to_income_proxy_missing_tracts": (
