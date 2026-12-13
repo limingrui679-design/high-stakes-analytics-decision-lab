@@ -355,3 +355,8 @@ dialog::backdrop { background: rgb(7 21 42 / 78%); backdrop-filter: blur(6px); }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+
+/* Keep the metrics in normal flow when the evidence links wrap. */
+.hero {padding-bottom:0}
+.hero .metric-strip {position:relative; margin:48px calc(-1 * clamp(24px, 6vw, 96px)) 0}
+@media (min-width:1100px) {.hero-copy {max-width:min(760px, calc(100% - 365px))}}

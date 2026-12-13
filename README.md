@@ -8,6 +8,10 @@ Turn a decision about people or resources into a reproducible comparison. The la
 
 Five nominal sites can depend heavily on one location. At a 10 km radius, closing the most consequential site in the Massachusetts composite-need plan drops coverage from **79.3% to 26.4%**. A single replacement chosen from 476 portfolios retains **78.5%** with all sites open and **69.1%** under the worst single closure. These are modeled shares of weighted need across 1,495 complete-case tracts. [Inspect the swap and all 60 closure outcomes](examples/real-data-cases/projects/spatial-equity-planning/site-continuity/)
 
+**[Compare two-site closures ↗](https://limingrui679-design.github.io/high-stakes-analytics-decision-lab/demo/stress.html)** · 15,504 plans · 20 candidates · 5 sites
+
+After the worst pair of closures, a plan protecting 95% of the best intact ACS score covers 28.61% of weighted transport need at 10 km. The one-swap plan covers 16.78%. [Methods and results](examples/real-data-cases/projects/spatial-equity-planning/closure-frontier/README.md)
+
 ## Explore the evidence
 
 [Evaluate all four frozen plans using CDC transportation hardship →](https://limingrui679-design.github.io/high-stakes-analytics-decision-lab/demo/transport.html) · [Source and study](examples/real-data-cases/projects/spatial-equity-planning/external-transport/)
