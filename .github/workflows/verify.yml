@@ -88,6 +88,8 @@ jobs:
       - name: Check pair closures and demand transfer
         run: python examples/real-data-cases/projects/spatial-equity-planning/closure-frontier/replay.py --check
       - run: cmp examples/real-data-cases/projects/spatial-equity-planning/closure-frontier/results.json demo/stress.json
+      - run: python transfer/replay.py --check
+      - run: cmp transfer/results.json demo/transfer.json
       - name: Rebuild and compare all thirty projects
         run: python scripts/verify_portfolio_reproducibility.py
 

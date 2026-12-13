@@ -12,6 +12,10 @@ Five nominal sites can depend heavily on one location. At a 10 km radius, closin
 
 After the worst pair of closures, a plan protecting 95% of the best intact ACS score covers 28.61% of weighted transport need at 10 km. The one-swap plan covers 16.78%. [Methods and results](examples/real-data-cases/projects/spatial-equity-planning/closure-frontier/README.md)
 
+**[Compare eight regions ↗](https://limingrui679-design.github.io/high-stakes-analytics-decision-lab/demo/transfer.html)** · 8 jurisdictions · 4,336 PLACES tracts · 15,504 plans each
+
+At 10 km, planning for two closures lifts average coverage of transport need from 24.77% to 28.70% in the worst case. Three jurisdictions gain and five tie. [Methods and results](transfer/README.md)
+
 ## Explore the evidence
 
 [Evaluate all four frozen plans using CDC transportation hardship →](https://limingrui679-design.github.io/high-stakes-analytics-decision-lab/demo/transport.html) · [Source and study](examples/real-data-cases/projects/spatial-equity-planning/external-transport/)

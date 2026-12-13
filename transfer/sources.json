@@ -1,0 +1,62 @@
+{
+  "b01003.dat": {
+    "sha256": "24ae3f523b4c54332ce0a71ba534569685a8a729056f975915d860d1eb943565",
+    "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b01003.dat"
+  },
+  "b19013.dat": {
+    "sha256": "c9007017b7bb29ba758c77612ec9a4a0b897a4ed931d527754629866f580a110",
+    "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b19013.dat"
+  },
+  "b25064.dat": {
+    "sha256": "8b887d1e102916ef12718e51a29ae303a562a1d7ac545756bfb6a76e3d7b96b7",
+    "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b25064.dat"
+  },
+  "b08301.dat": {
+    "sha256": "8263901a28b8dc2cd3bfa287c1365244f54f6405eb0cef926fac67ff095f2260",
+    "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b08301.dat"
+  },
+  "b17001.dat": {
+    "sha256": "578e998daf0823a16e923e937cdff470392fcdd5fc1b0f963487ba5672c1c0b7",
+    "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b17001.dat"
+  },
+  "NH.json": {
+    "sha256": "44583f4332e8acc17cc58d767f27a92292fea2977317d3f781cc0683e6213f79",
+    "url": "https://data.cdc.gov/resource/yjkw-uj5s.json?%24select=countyfips%2Ctractfips%2Ctotalpop18plus%2Clacktrpt_crudeprev%2Cgeolocation&%24where=stateabbr%3D%27NH%27&%24limit=10000&%24order=tractfips"
+  },
+  "ME.json": {
+    "sha256": "95a2a8cbac81fdaf39d52e025e5013618558591129c02c7988207a6717c52b08",
+    "url": "https://data.cdc.gov/resource/yjkw-uj5s.json?%24select=countyfips%2Ctractfips%2Ctotalpop18plus%2Clacktrpt_crudeprev%2Cgeolocation&%24where=stateabbr%3D%27ME%27&%24limit=10000&%24order=tractfips"
+  },
+  "CT.json": {
+    "sha256": "f023cd9dc04d2eadfc7c699ef191f832bdd741c0a3e686f10e819f1f56ee9b4c",
+    "url": "https://data.cdc.gov/resource/yjkw-uj5s.json?%24select=countyfips%2Ctractfips%2Ctotalpop18plus%2Clacktrpt_crudeprev%2Cgeolocation&%24where=stateabbr%3D%27CT%27&%24limit=10000&%24order=tractfips"
+  },
+  "VT.json": {
+    "sha256": "9502a2de5f6654e54ff452b6d31f09e9361b35bf4b6bdd2d481bd647cc0091cd",
+    "url": "https://data.cdc.gov/resource/yjkw-uj5s.json?%24select=countyfips%2Ctractfips%2Ctotalpop18plus%2Clacktrpt_crudeprev%2Cgeolocation&%24where=stateabbr%3D%27VT%27&%24limit=10000&%24order=tractfips"
+  },
+  "DE.json": {
+    "sha256": "d0c19d49c189a5c13bfba69f2c34d51796b74b2c01d9b73566ea0ed8dc3bd01d",
+    "url": "https://data.cdc.gov/resource/yjkw-uj5s.json?%24select=countyfips%2Ctractfips%2Ctotalpop18plus%2Clacktrpt_crudeprev%2Cgeolocation&%24where=stateabbr%3D%27DE%27&%24limit=10000&%24order=tractfips"
+  },
+  "RI.json": {
+    "sha256": "56d89c3d4632c9269a38d39b115b08d5f1578045b19fd27b791b5e671ab0c484",
+    "url": "https://data.cdc.gov/resource/yjkw-uj5s.json?%24select=countyfips%2Ctractfips%2Ctotalpop18plus%2Clacktrpt_crudeprev%2Cgeolocation&%24where=stateabbr%3D%27RI%27&%24limit=10000&%24order=tractfips"
+  },
+  "DC.json": {
+    "sha256": "94f825ff18ce51e9d6dcae7e58378629499fc08b0358d90f2189c616d7596ab9",
+    "url": "https://data.cdc.gov/resource/yjkw-uj5s.json?%24select=countyfips%2Ctractfips%2Ctotalpop18plus%2Clacktrpt_crudeprev%2Cgeolocation&%24where=stateabbr%3D%27DC%27&%24limit=10000&%24order=tractfips"
+  },
+  "WV.json": {
+    "sha256": "41afb7e7a2c99d2c88c17405e4d5930d41a061c90df773b7ddeff4a15dc0481a",
+    "url": "https://data.cdc.gov/resource/yjkw-uj5s.json?%24select=countyfips%2Ctractfips%2Ctotalpop18plus%2Clacktrpt_crudeprev%2Cgeolocation&%24where=stateabbr%3D%27WV%27&%24limit=10000&%24order=tractfips"
+  },
+  "MD.json": {
+    "sha256": "4240072be3cbfd2a2cffdcfbd8e2dba4d593f1c261d21d5b93a2fa79fed8be7a",
+    "url": "https://data.cdc.gov/resource/yjkw-uj5s.json?%24select=countyfips%2Ctractfips%2Ctotalpop18plus%2Clacktrpt_crudeprev%2Cgeolocation&%24where=stateabbr%3D%27MD%27&%24limit=10000&%24order=tractfips"
+  },
+  "2023_Gaz_tracts_national.zip": {
+    "sha256": "d97f27a434fb9f7b9994ec15ea5bbe41f7b7f4c2aabb3dfe437448bf4e1bc93c",
+    "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2023_Gazetteer/2023_Gaz_tracts_national.zip"
+  }
+}
