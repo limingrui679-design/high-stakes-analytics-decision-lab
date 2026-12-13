@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 282" role="img" aria-labelledby="title desc">
+<title id="title">Coverage after the worst two closures · 10 km · region means</title><desc id="desc">Adult need covered (%). Intact 24.77, Two losses 28.70, Three radii 28.52</desc>
+<rect width="100%" height="100%" rx="14" fill="#f5f7f4"/><g font-family="Arial, sans-serif" fill="#172f3a">
+<text x="28" y="43" font-size="26" font-weight="bold">Coverage after the worst two closures</text><text x="28" y="78" font-size="20">10 km · region means · Adult need covered (%)</text>
+<text x="28" y="129" font-size="20">Intact</text><rect x="261" y="111" width="488" height="20" fill="#dde5e3"/><rect x="261.00" y="111" width="124.26" height="20" fill="#006456"/><path d="M261.00 106v30" stroke="#263f49"/><text x="865" y="129" text-anchor="end" font-size="21" font-weight="bold">24.77</text>
+<text x="28" y="179" font-size="20">Two losses</text><rect x="261" y="161" width="488" height="20" fill="#dde5e3"/><rect x="261.00" y="161" width="143.99" height="20" fill="#006456"/><path d="M261.00 156v30" stroke="#263f49"/><text x="865" y="179" text-anchor="end" font-size="21" font-weight="bold">28.70</text>
+<text x="28" y="229" font-size="20">Three radii</text><rect x="261" y="211" width="488" height="20" fill="#dde5e3"/><rect x="261.00" y="211" width="143.09" height="20" fill="#006456"/><path d="M261.00 206v30" stroke="#263f49"/><text x="865" y="229" text-anchor="end" font-size="21" font-weight="bold">28.52</text>
+</g></svg>
