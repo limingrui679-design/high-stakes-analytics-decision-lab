@@ -61,3 +61,23 @@ tr{margin-bottom:10px}
 aside{padding:12px}
 }
 @media print{body{background:white}.hero,.split{display:block}.links,select,label{display:none}tr,.line{break-inside:avoid}.track{print-color-adjust:exact}}
+
+/* Network outcomes use the same percentage scale for every service assumption. */
+.shared{margin-bottom:22px;scroll-margin-top:14px}
+.shared-controls{border:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;padding:0;margin:0;min-width:0}
+.shared-controls legend{font-weight:700;font-size:15px;margin-bottom:9px}
+.shared-controls label{display:grid;grid-template-columns:minmax(0,1fr);gap:5px;align-content:end}
+.shared-controls select{min-width:0;width:100%;max-width:100%}
+.shared-hint,.shared details p{color:#354f58;margin:12px 0 18px;font-size:15px}
+.shared-split{display:grid;grid-template-columns:1fr 1.16fr;gap:4%;padding-top:15px;border-top:1px solid #cbd6d2;font-variant-numeric:tabular-nums}
+.shared-split>*{min-width:0}
+.shared-row{display:grid;grid-template-columns:95px minmax(0,1fr) 62px;gap:10px;align-items:center;min-height:42px;font-size:15px}
+.shared-row b{text-align:right}
+.shared-rail{height:14px;background:#edf1ef;border-radius:2px}
+.shared-rail i{display:block;height:100%;border-radius:2px;background:#466077}
+.shared-row:nth-child(2) i{background:#945028}
+.shared-row:nth-child(3) i{background:var(--ink)}
+.shared aside p{margin-top:4px}
+.shared .links{margin-bottom:0}
+@media(max-width:900px){.shared-split{grid-template-columns:1fr;gap:16px}.shared-controls{grid-template-columns:1fr 1fr}}
+@media(max-width:510px){.shared-controls{grid-template-columns:1fr}.shared-row{grid-template-columns:85px minmax(0,1fr) 54px;gap:7px;font-size:14px}}

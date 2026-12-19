@@ -1,20 +1,62 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Which sites still cover demand after two closures? · High-Stakes Analytics</title><meta name="description" content="At 10 km, planning for two closures lifts average coverage of transport need from 24.77% to 28.70% in the worst case. Three jurisdictions gain and five tie.">
-<link rel="stylesheet" href="transfer.css"><script defer src="transfer.js"></script></head>
+<title>Where do two closures matter most? · High-Stakes Analytics</title><meta name="description" content="At 10 km, the two-loss plan covers 45.51% of average regional need if two sites close across the network. Allow two closures in each of eight regions and coverage falls to 28.70%.">
+<link rel="stylesheet" href="transfer.css"><script defer src="transfer.js"></script><script defer src="shared.js"></script></head>
 <body style="--ink:#006456;--zero:0.000000%">
 <header><strong>High-Stakes Analytics</strong><a href="./">← Overview</a></header>
-<main><div class="hero"><div><p class="kicker">8 jurisdictions · 4,336 PLACES tracts · 15,504 plans each</p><h1>Which sites still cover demand after two closures?</h1></div><p>At 10 km, planning for two closures lifts average coverage of transport need from 24.77% to 28.70% in the worst case. Three jurisdictions gain and five tie.</p></div>
-<section class="card" aria-labelledby="comparison"><div class="meta"><h2 id="comparison">Coverage after the worst two closures</h2>
+<main><div class="hero"><div><p class="kicker">8 jurisdictions · 4,336 PLACES tracts · 15,504 plans each</p><h1>Where do two closures matter most?</h1></div><p>At 10 km, the two-loss plan covers 45.51% of average regional need if two sites close across the network. Allow two closures in each of eight regions and coverage falls to 28.70%.</p></div>
+<section class="card shared" id="shared" aria-labelledby="shared-title">
+<p class="kicker">One network · 40 modeled sites</p>
+<h2 id="shared-title">Which plan protects the most transportation need?</h2>
+<p class="hint">Each of the three plans opens five sites per jurisdiction. Compare their worst outcomes under the same limit on closures. The worst locations can differ between plans.</p>
+<fieldset class="shared-controls">
+<legend>Set the network scenario</legend>
+<label for="radius">Service radius<select id="radius" disabled><option value="5">5 km</option><option value="10" selected>10 km</option><option value="15">15 km</option></select></label>
+<label for="closures">Closures across the network<select id="closures" aria-describedby="budget-help" disabled><option value="0">None</option><option value="1">Up to 1</option><option value="2" selected>Up to 2</option></select></label>
+<label for="weight">How to count need<select id="weight" disabled><option value="equal">Equal regions</option><option value="pooled">Pooled need</option></select></label>
+<label for="access">Service area<select id="access" disabled><option value="local">Home region only</option><option value="cross_border">Across borders</option></select></label>
+</fieldset>
+<p id="budget-help" class="shared-hint">All 821 possibilities include no closures, 40 single sites and 780 pairs. Larger budgets cap losses at two sites per region.</p>
+<div class="shared-split">
+<figure><figcaption>Need still covered · Higher is better · 0–100%</figcaption>
+<div id="shared-bars">
+<div class="shared-row"><span>Intact</span><span class="shared-rail" aria-hidden="true"><i style="width:43.154668%"></i></span><b>43.15%</b></div>
+<div class="shared-row"><span>Two losses</span><span class="shared-rail" aria-hidden="true"><i style="width:45.512811%"></i></span><b>45.51%</b></div>
+<div class="shared-row"><span>Three radii</span><span class="shared-rail" aria-hidden="true"><i style="width:45.652795%"></i></span><b>45.65%</b></div>
+</div>
+</figure>
+<table>
+<caption>Effect of the worst closures · Loss in percentage points</caption>
+<thead><tr><th scope="col">Plan</th><th scope="col">All open</th><th scope="col">Loss</th><th scope="col" id="witness-title">Sites by region</th></tr></thead>
+<tbody id="shared-rows">
+<tr><th scope="row">Intact</th><td data-name="All open">53.34%</td><td data-name="Loss">10.18</td><td data-name="Sites by region">DE + RI</td></tr>
+<tr><th scope="row">Two losses</th><td data-name="All open">52.96%</td><td data-name="Loss">7.45</td><td data-name="Sites by region">RI + RI</td></tr>
+<tr><th scope="row">Three radii</th><td data-name="All open">52.60%</td><td data-name="Loss">6.94</td><td data-name="Sites by region">RI + RI</td></tr>
+</tbody></table>
+</div>
+<aside role="status" aria-atomic="true"><strong id="shared-best">Three radii leads at 45.65%, 0.14 points ahead of Two losses.</strong>
+<p id="shared-scope">Each jurisdiction has the same weight. Pooling need instead puts Intact first at 39.76%.</p></aside>
+<p class="shared-hint">The labels describe how sites were selected. Intact prioritizes coverage with all sites open. Two losses protects against a local pair of closures at 10 km. Three radii protects against local pairs at 5, 10 and 15 km.</p>
+<details><summary>Why do the rankings change?</summary>
+<p>Each tract contributes its adult population multiplied by the CDC estimate of transportation hardship. Equal regions averages eight coverage rates. Pooled need divides all covered need by total need. Larger concentrations of need carry more weight in the pooled comparison.</p>
+<p>Repeated region codes indicate two sites in the same jurisdiction. We examine every possible closure pair for each plan and show one worst combination. The download lists tract codes and tie counts. These are hypothetical locations, and straight-line distance stands in for access.</p>
+<p>With local service, a separate allocation calculation checks the network result and extends it to 16 closures, at most two per jurisdiction. Allowing service across borders changes which sites can cover a tract. That scenario uses the direct search through two closures.</p>
+</details>
+<nav class="links" aria-label="Network evidence"><a href="shared.json" download>Network results ↓</a>
+<a href="https://github.com/limingrui679-design/high-stakes-analytics-decision-lab/blob/main/transfer/SHARED.md">Methods and evidence ↗</a>
+<a href="https://github.com/limingrui679-design/high-stakes-analytics-decision-lab/blob/main/transfer/shared.py">Replay code ↗</a>
+<a href="#comparison">Compare two closures per region ↓</a></nav>
+</section>
+<section class="card" aria-labelledby="comparison"><div class="meta"><h2 id="comparison">Two closures in each jurisdiction</h2>
 <label for="view">Compare<select id="view"><option value="v1">10 km · region means</option><option value="v2">5 km · region means</option><option value="v3">15 km · region means</option><option value="v4">CT · 10 km</option><option value="v5">DE · 10 km</option><option value="v6">DC · 10 km</option><option value="v7">ME · 10 km</option><option value="v8">MD · 10 km</option><option value="v9">NH · 10 km</option><option value="v10">RI · 10 km</option><option value="v11">WV · 10 km</option></select></label></div>
 <span id="status" role="status" style="position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden"></span>
-<article class="panel" id="v1" data-heading="Coverage after the worst two closures" data-summary="Each row holds the sites fixed across radii. The range omits one jurisdiction at a time.">
+<article class="panel" id="v1" data-heading="Two closures in each jurisdiction" data-summary="Each row holds the sites fixed across radii. The range omits one jurisdiction at a time.">
 <p class="hint">Each row holds the sites fixed across radii. The range omits one jurisdiction at a time.</p>
 <div class="split"><figure><figcaption>Adult need covered (%)</figcaption><div class="line"><span>Intact</span><span aria-hidden="true" class="track"><i class="pos" style="left:0.000000%;width:25.462338%"></i></span><b>24.77</b></div><div class="line"><span>Two losses</span><span aria-hidden="true" class="track"><i class="pos" style="left:0.000000%;width:29.505881%"></i></span><b>28.70</b></div><div class="line"><span>Three radii</span><span aria-hidden="true" class="track"><i class="pos" style="left:0.000000%;width:29.321939%"></i></span><b>28.52</b></div></figure>
-<table><caption>10 km · region means · Paired results</caption><thead><tr><th scope="col">Comparison</th><th scope="col">Mean (%)</th><th scope="col">Omission range (%)</th></tr></thead><tbody><tr><th scope="row">Intact</th><td data-name="Mean (%)">24.77</td><td data-name="Omission range (%)">16.44–26.73</td></tr><tr><th scope="row">Two losses</th><td data-name="Mean (%)">28.70</td><td data-name="Omission range (%)">18.90–31.23</td></tr><tr><th scope="row">Three radii</th><td data-name="Mean (%)">28.52</td><td data-name="Omission range (%)">19.72–31.20</td></tr></tbody></table></div></article><article class="panel" id="v2" data-heading="Coverage after the worst two closures" data-summary="Each row holds the sites fixed across radii. The range omits one jurisdiction at a time." hidden>
+<table><caption>10 km · region means · Paired results</caption><thead><tr><th scope="col">Comparison</th><th scope="col">Mean (%)</th><th scope="col">Omission range (%)</th></tr></thead><tbody><tr><th scope="row">Intact</th><td data-name="Mean (%)">24.77</td><td data-name="Omission range (%)">16.44–26.73</td></tr><tr><th scope="row">Two losses</th><td data-name="Mean (%)">28.70</td><td data-name="Omission range (%)">18.90–31.23</td></tr><tr><th scope="row">Three radii</th><td data-name="Mean (%)">28.52</td><td data-name="Omission range (%)">19.72–31.20</td></tr></tbody></table></div></article><article class="panel" id="v2" data-heading="Two closures in each jurisdiction" data-summary="Each row holds the sites fixed across radii. The range omits one jurisdiction at a time." hidden>
 <p class="hint">Each row holds the sites fixed across radii. The range omits one jurisdiction at a time.</p>
 <div class="split"><figure><figcaption>Adult need covered (%)</figcaption><div class="line"><span>Intact</span><span aria-hidden="true" class="track"><i class="pos" style="left:0.000000%;width:11.471387%"></i></span><b>11.16</b></div><div class="line"><span>Two losses</span><span aria-hidden="true" class="track"><i class="pos" style="left:0.000000%;width:16.494929%"></i></span><b>16.04</b></div><div class="line"><span>Three radii</span><span aria-hidden="true" class="track"><i class="pos" style="left:0.000000%;width:16.453320%"></i></span><b>16.00</b></div></figure>
-<table><caption>5 km · region means · Paired results</caption><thead><tr><th scope="col">Comparison</th><th scope="col">Mean (%)</th><th scope="col">Omission range (%)</th></tr></thead><tbody><tr><th scope="row">Intact</th><td data-name="Mean (%)">11.16</td><td data-name="Omission range (%)">7.83–12.04</td></tr><tr><th scope="row">Two losses</th><td data-name="Mean (%)">16.04</td><td data-name="Omission range (%)">9.21–17.57</td></tr><tr><th scope="row">Three radii</th><td data-name="Mean (%)">16.00</td><td data-name="Omission range (%)">10.54–17.49</td></tr></tbody></table></div></article><article class="panel" id="v3" data-heading="Coverage after the worst two closures" data-summary="Each row holds the sites fixed across radii. The range omits one jurisdiction at a time." hidden>
+<table><caption>5 km · region means · Paired results</caption><thead><tr><th scope="col">Comparison</th><th scope="col">Mean (%)</th><th scope="col">Omission range (%)</th></tr></thead><tbody><tr><th scope="row">Intact</th><td data-name="Mean (%)">11.16</td><td data-name="Omission range (%)">7.83–12.04</td></tr><tr><th scope="row">Two losses</th><td data-name="Mean (%)">16.04</td><td data-name="Omission range (%)">9.21–17.57</td></tr><tr><th scope="row">Three radii</th><td data-name="Mean (%)">16.00</td><td data-name="Omission range (%)">10.54–17.49</td></tr></tbody></table></div></article><article class="panel" id="v3" data-heading="Two closures in each jurisdiction" data-summary="Each row holds the sites fixed across radii. The range omits one jurisdiction at a time." hidden>
 <p class="hint">Each row holds the sites fixed across radii. The range omits one jurisdiction at a time.</p>
 <div class="split"><figure><figcaption>Adult need covered (%)</figcaption><div class="line"><span>Intact</span><span aria-hidden="true" class="track"><i class="pos" style="left:0.000000%;width:32.195055%"></i></span><b>31.31</b></div><div class="line"><span>Two losses</span><span aria-hidden="true" class="track"><i class="pos" style="left:0.000000%;width:35.871692%"></i></span><b>34.89</b></div><div class="line"><span>Three radii</span><span aria-hidden="true" class="track"><i class="pos" style="left:0.000000%;width:38.278563%"></i></span><b>37.23</b></div></figure>
 <table><caption>15 km · region means · Paired results</caption><thead><tr><th scope="col">Comparison</th><th scope="col">Mean (%)</th><th scope="col">Omission range (%)</th></tr></thead><tbody><tr><th scope="row">Intact</th><td data-name="Mean (%)">31.31</td><td data-name="Omission range (%)">21.50–33.89</td></tr><tr><th scope="row">Two losses</th><td data-name="Mean (%)">34.89</td><td data-name="Omission range (%)">25.59–37.98</td></tr><tr><th scope="row">Three radii</th><td data-name="Mean (%)">37.23</td><td data-name="Omission range (%)">28.26–40.80</td></tr></tbody></table></div></article><article class="panel" id="v4" data-heading="Two closures in CT" data-summary="819 ACS design tracts and 876 PLACES evaluation tracts. 84 plans pass the floor." hidden>
