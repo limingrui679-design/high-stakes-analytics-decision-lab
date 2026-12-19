@@ -32,10 +32,12 @@ portfolio: check-python
 	$(PYTHON) scripts/verify_portfolio_reproducibility.py
 
 verify: test portfolio
+	$(PYTHON) -m transfer.shared --check
+	$(PYTHON) -m unittest transfer.test_shared
 
 quality:
 	$(PYTHON) scripts/check_tracked_secrets.py
-	ruff check scripts tests examples/real-data-cases/projects/_shared/safe_external_io.py examples/real-data-cases/projects/_shared/applied_*.py examples/real-data-cases/projects/*/study.py examples/real-data-cases/projects/*/extract.py examples/real-data-cases/projects/*/benchmark_solver.py examples/real-data-cases/source_tools/*.py
+	ruff check scripts tests transfer/shared.py transfer/test_shared.py examples/real-data-cases/projects/_shared/safe_external_io.py examples/real-data-cases/projects/_shared/applied_*.py examples/real-data-cases/projects/*/study.py examples/real-data-cases/projects/*/extract.py examples/real-data-cases/projects/*/benchmark_solver.py examples/real-data-cases/source_tools/*.py
 	mypy
 	codespell --config .codespellrc README.md CHANGELOG.md CONTRIBUTING.md SECURITY.md VERSIONING.md demo docs references scripts skills tests
 

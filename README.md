@@ -14,7 +14,9 @@ After the worst pair of closures, a plan protecting 95% of the best intact ACS s
 
 **[Compare eight regions ↗](https://limingrui679-design.github.io/high-stakes-analytics-decision-lab/demo/transfer.html)** · 8 jurisdictions · 4,336 PLACES tracts · 15,504 plans each
 
-At 10 km, planning for two closures lifts average coverage of transport need from 24.77% to 28.70% in the worst case. Three jurisdictions gain and five tie. [Methods and results](transfer/README.md)
+At 10 km, closing two sites in each of eight jurisdictions leaves the intact plan covering 24.77% of regional need and the two-loss plan covering 28.70%. Three jurisdictions gain and five tie. [Methods and results](transfer/README.md)
+
+[**What if only two sites close across all 40?**](https://limingrui679-design.github.io/high-stakes-analytics-decision-lab/demo/transfer.html#shared) With equal weight per region, the three-radius plan leads at 45.65%, just ahead of the two-loss plan at 45.51%. Pool all modeled need and the intact plan leads at 39.76%. [Compare all 821 closure sets per plan](transfer/SHARED.md).
 
 ## Explore the evidence
 
@@ -37,6 +39,6 @@ npx skills add limingrui679-design/high-stakes-analytics-decision-lab -g
 
 The public portfolio contains 30 primary reports and 16 conditional briefs—46 intelligence products in total—plus 176 canonical accessible figures: 95 evidence figures and 81 decision figures.
 
-The 120 public tests cover numerical behavior, evidence lineage and reproducibility. Run the complete 120-test suite and the 30-case rebuild with `make verify`.
+The 120 public tests cover numerical behavior, evidence lineage and reproducibility. Run the complete 120-test suite, the 30-case rebuild and seven network checks with `make verify`. Run `node --test transfer/shared.test.cjs` for the interactive comparisons.
 
 </details>

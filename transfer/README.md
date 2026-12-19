@@ -2,7 +2,9 @@
 
 8 jurisdictions · 4,336 PLACES tracts · 15,504 plans each
 
-At 10 km, planning for two closures lifts average coverage of transport need from 24.77% to 28.70% in the worst case. Three jurisdictions gain and five tie.
+At 10 km, closing two sites in each of eight jurisdictions leaves the intact plan covering 24.77% of regional need and the two-loss plan covering 28.70%. Three jurisdictions gain and five tie.
+
+[**What if only two sites close across all 40?**](https://limingrui679-design.github.io/high-stakes-analytics-decision-lab/demo/transfer.html#shared) With equal weight per region, the three-radius plan leads at 45.65%, just ahead of the two-loss plan at 45.51%. Pool all modeled need and the intact plan leads at 39.76%. [Compare all 821 closure sets per plan](SHARED.md).
 
 ![Coverage after the worst two closures, Adult need covered (%)](comparison.svg)
 
