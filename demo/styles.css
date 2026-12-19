@@ -140,8 +140,8 @@ h1 em { color: #56d5c7; font-family: Georgia, "Times New Roman", serif; font-wei
   font-weight: 760;
   text-decoration: none;
 }
-.button-primary { color: white; background: var(--teal); box-shadow: 0 12px 30px rgb(0 140 130 / 22%); }
-.button-primary:hover { background: #00a397; }
+.button-primary { color: white; background: var(--teal-dark); box-shadow: 0 12px 30px rgb(0 140 130 / 22%); }
+.button-primary:hover { background: #005951; }
 .button-quiet { color: #d4dfec; border: 1px solid #36516f; }
 
 .orbit-card {
@@ -273,7 +273,7 @@ input:focus, select:focus { outline: 3px solid rgb(0 140 130 / 16%); border-colo
 .tag-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 18px; }
 .tag { padding: 5px 8px; color: #3d4c61; background: #eef3f8; border-radius: 999px; font-size: 9px; font-weight: 700; }
 .endpoint { margin: 20px 0 0; padding-top: 14px; border-top: 1px solid var(--grid); color: var(--ink-soft); font-size: 11px; }
-.endpoint span { color: var(--coral); font-weight: 800; text-transform: uppercase; letter-spacing: .08em; }
+.endpoint span { color: #b33f2a; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; }
 .card-action { margin-top: 16px; align-self: flex-start; padding: 0; color: var(--teal-dark); background: transparent; border: 0; font-weight: 780; cursor: pointer; }
 .empty-state { padding: 70px 24px; text-align: center; background: white; border: 1px dashed #b9c6d5; border-radius: 16px; }
 
@@ -289,7 +289,7 @@ input:focus, select:focus { outline: 3px solid rgb(0 140 130 / 16%); border-colo
 .text-link { color: #56d5c7; font-weight: 760; text-decoration: none; }
 .method-steps { margin: 0; padding: 0; list-style: none; }
 .method-steps li { display: grid; grid-template-columns: 52px 1fr; gap: 18px; padding: 22px 0; border-bottom: 1px solid #294866; }
-.method-steps > li > span { color: var(--teal); font: 800 13px/1.5 ui-monospace, monospace; }
+.method-steps > li > span { color: #53d5c7; font: 800 13px/1.5 ui-monospace, monospace; }
 .method-steps strong, .method-steps small { display: block; }
 .method-steps strong { font-size: 18px; }
 .method-steps small { margin-top: 4px; color: #93a9c0; }

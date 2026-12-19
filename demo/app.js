@@ -86,7 +86,8 @@
         <p class="case-question">${escapeHtml(item.question)}</p>
         <div class="tag-row">${item.signals.slice(0, 3).map((signal) => `<span class="tag">${escapeHtml(signal)}</span>`).join("")}</div>
         <p class="endpoint"><span>Valid endpoint</span><br>${escapeHtml(item.endpoint)}</p>
-        <button class="card-action" type="button">Inspect evidence →</button>
+        <button class="card-action" type="button" aria-haspopup="dialog"
+          aria-label="Inspect evidence → ${escapeHtml(item.title)}">Inspect evidence →</button>
       </div>`;
     article.querySelector("button").addEventListener("click", () => openCase(item));
     return article;
