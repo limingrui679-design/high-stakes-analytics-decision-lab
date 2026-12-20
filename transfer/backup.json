@@ -1,0 +1,2090 @@
+[
+  {
+    "method": "Intact",
+    "radius": 5,
+    "access": "local",
+    "weight": "equal",
+    "acs_optima": 1,
+    "coverage_range": [
+      27.152453,
+      27.152453
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "11001007901",
+          "44007000700"
+        ],
+        "coverage": 22.965002,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "11001007901",
+          "44007000700"
+        ],
+        "outage": [
+          "10003000601",
+          "33011001300"
+        ],
+        "coverage": 27.152453,
+        "gain_pp": 4.187451
+      },
+      "joint": {
+        "backup": [
+          "11001007901",
+          "44007000700"
+        ],
+        "outage": [
+          "10003000601",
+          "33011001300"
+        ],
+        "coverage": 27.152453,
+        "gain_pp": 4.187451
+      },
+      "retrospective": {
+        "backup": [
+          "11001007901",
+          "44007000700"
+        ],
+        "outage": [
+          "10003000601",
+          "33011001300"
+        ],
+        "coverage": 27.152453,
+        "gain_pp": 4.187451
+      }
+    }
+  },
+  {
+    "method": "Intact",
+    "radius": 5,
+    "access": "local",
+    "weight": "pooled",
+    "acs_optima": 1,
+    "coverage_range": [
+      22.156898,
+      22.156898
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "24510130100",
+          "44007000700"
+        ],
+        "coverage": 20.53418,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "24510130100",
+          "44007000700"
+        ],
+        "outage": [
+          "09170142100",
+          "24033980000"
+        ],
+        "coverage": 22.156898,
+        "gain_pp": 1.622719
+      },
+      "joint": {
+        "backup": [
+          "24510130100",
+          "44007000700"
+        ],
+        "outage": [
+          "09170142100",
+          "24033980000"
+        ],
+        "coverage": 22.156898,
+        "gain_pp": 1.622719
+      },
+      "retrospective": {
+        "backup": [
+          "24510130100",
+          "44007000700"
+        ],
+        "outage": [
+          "09170142100",
+          "24033980000"
+        ],
+        "coverage": 22.156898,
+        "gain_pp": 1.622719
+      }
+    }
+  },
+  {
+    "method": "Intact",
+    "radius": 5,
+    "access": "cross_border",
+    "weight": "equal",
+    "acs_optima": 1,
+    "coverage_range": [
+      27.313828,
+      27.313828
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "11001007901",
+          "44007000700"
+        ],
+        "coverage": 23.118521,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "11001007901",
+          "44007000700"
+        ],
+        "outage": [
+          "10003000601",
+          "33011001300"
+        ],
+        "coverage": 27.313828,
+        "gain_pp": 4.195307
+      },
+      "joint": {
+        "backup": [
+          "11001007901",
+          "44007000700"
+        ],
+        "outage": [
+          "10003000601",
+          "33011001300"
+        ],
+        "coverage": 27.313828,
+        "gain_pp": 4.195307
+      },
+      "retrospective": {
+        "backup": [
+          "11001007901",
+          "44007000700"
+        ],
+        "outage": [
+          "10003000601",
+          "33011001300"
+        ],
+        "coverage": 27.313828,
+        "gain_pp": 4.195307
+      }
+    }
+  },
+  {
+    "method": "Intact",
+    "radius": 5,
+    "access": "cross_border",
+    "weight": "pooled",
+    "acs_optima": 1,
+    "coverage_range": [
+      22.619736,
+      22.619736
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "24510130100",
+          "44007000700"
+        ],
+        "coverage": 20.997017,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "24510130100",
+          "44007000700"
+        ],
+        "outage": [
+          "09170142100",
+          "24033980000"
+        ],
+        "coverage": 22.619736,
+        "gain_pp": 1.622719
+      },
+      "joint": {
+        "backup": [
+          "24510130100",
+          "44007000700"
+        ],
+        "outage": [
+          "09170142100",
+          "24033980000"
+        ],
+        "coverage": 22.619736,
+        "gain_pp": 1.622719
+      },
+      "retrospective": {
+        "backup": [
+          "24510130100",
+          "44007000700"
+        ],
+        "outage": [
+          "09170142100",
+          "24033980000"
+        ],
+        "coverage": 22.619736,
+        "gain_pp": 1.622719
+      }
+    }
+  },
+  {
+    "method": "Intact",
+    "radius": 10,
+    "access": "local",
+    "weight": "equal",
+    "acs_optima": 1,
+    "coverage_range": [
+      49.101012,
+      49.101012
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "10003000601",
+          "44007000700"
+        ],
+        "coverage": 43.154668,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "10003000601",
+          "44007000700"
+        ],
+        "outage": [
+          "09110496100",
+          "10003014501"
+        ],
+        "coverage": 49.101012,
+        "gain_pp": 5.946345
+      },
+      "joint": {
+        "backup": [
+          "10003000601",
+          "44007000700"
+        ],
+        "outage": [
+          "09110496100",
+          "10003014501"
+        ],
+        "coverage": 49.101012,
+        "gain_pp": 5.946345
+      },
+      "retrospective": {
+        "backup": [
+          "10003000601",
+          "44007000700"
+        ],
+        "outage": [
+          "09110496100",
+          "10003014501"
+        ],
+        "coverage": 49.101012,
+        "gain_pp": 5.946345
+      }
+    }
+  },
+  {
+    "method": "Intact",
+    "radius": 10,
+    "access": "local",
+    "weight": "pooled",
+    "acs_optima": 1,
+    "coverage_range": [
+      41.204854,
+      41.204854
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "24005452300",
+          "24510130100"
+        ],
+        "coverage": 39.758931,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "24510130100",
+          "44007000700"
+        ],
+        "outage": [
+          "09110496100",
+          "24033980000"
+        ],
+        "coverage": 41.204854,
+        "gain_pp": 1.445923
+      },
+      "joint": {
+        "backup": [
+          "24510130100",
+          "44007000700"
+        ],
+        "outage": [
+          "09110496100",
+          "24033980000"
+        ],
+        "coverage": 41.204854,
+        "gain_pp": 1.445923
+      },
+      "retrospective": {
+        "backup": [
+          "24033980000",
+          "24510130100"
+        ],
+        "outage": [
+          "09110496100",
+          "44007000700"
+        ],
+        "coverage": 41.512525,
+        "gain_pp": 1.753594
+      }
+    }
+  },
+  {
+    "method": "Intact",
+    "radius": 10,
+    "access": "cross_border",
+    "weight": "equal",
+    "acs_optima": 1,
+    "coverage_range": [
+      49.25719,
+      49.25719
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "10003000601",
+          "44007000700"
+        ],
+        "coverage": 43.33951,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "10003000601",
+          "44007000700"
+        ],
+        "outage": [
+          "09110496100",
+          "10003014501"
+        ],
+        "coverage": 49.25719,
+        "gain_pp": 5.917679
+      },
+      "joint": {
+        "backup": [
+          "10003000601",
+          "44007000700"
+        ],
+        "outage": [
+          "09110496100",
+          "10003014501"
+        ],
+        "coverage": 49.25719,
+        "gain_pp": 5.917679
+      },
+      "retrospective": {
+        "backup": [
+          "10003000601",
+          "44007000700"
+        ],
+        "outage": [
+          "09110496100",
+          "10003014501"
+        ],
+        "coverage": 49.25719,
+        "gain_pp": 5.917679
+      }
+    }
+  },
+  {
+    "method": "Intact",
+    "radius": 10,
+    "access": "cross_border",
+    "weight": "pooled",
+    "acs_optima": 1,
+    "coverage_range": [
+      42.686072,
+      42.686072
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "24005452300",
+          "24510130100"
+        ],
+        "coverage": 40.035926,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "24510130100",
+          "44007000700"
+        ],
+        "outage": [
+          "09110496100",
+          "24033980000"
+        ],
+        "coverage": 42.686072,
+        "gain_pp": 2.650146
+      },
+      "joint": {
+        "backup": [
+          "24510130100",
+          "44007000700"
+        ],
+        "outage": [
+          "09110496100",
+          "24033980000"
+        ],
+        "coverage": 42.686072,
+        "gain_pp": 2.650146
+      },
+      "retrospective": {
+        "backup": [
+          "24510130100",
+          "44007000700"
+        ],
+        "outage": [
+          "09110496100",
+          "24033980000"
+        ],
+        "coverage": 42.686072,
+        "gain_pp": 2.650146
+      }
+    }
+  },
+  {
+    "method": "Intact",
+    "radius": 15,
+    "access": "local",
+    "weight": "equal",
+    "acs_optima": 1,
+    "coverage_range": [
+      57.350865,
+      57.350865
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "44003022202",
+          "44007000700"
+        ],
+        "coverage": 53.565821,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "10003000601",
+          "44007000700"
+        ],
+        "outage": [
+          "09110496100",
+          "10003014501"
+        ],
+        "coverage": 57.350865,
+        "gain_pp": 3.785044
+      },
+      "joint": {
+        "backup": [
+          "10003000601",
+          "44007000700"
+        ],
+        "outage": [
+          "09110496100",
+          "10003014501"
+        ],
+        "coverage": 57.350865,
+        "gain_pp": 3.785044
+      },
+      "retrospective": {
+        "backup": [
+          "10003014501",
+          "44007000700"
+        ],
+        "outage": [
+          "09110496100",
+          "10003000601"
+        ],
+        "coverage": 57.3854,
+        "gain_pp": 3.819579
+      }
+    }
+  },
+  {
+    "method": "Intact",
+    "radius": 15,
+    "access": "local",
+    "weight": "pooled",
+    "acs_optima": 2,
+    "coverage_range": [
+      50.878442,
+      50.878442
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "24005452300",
+          "24510130100"
+        ],
+        "coverage": 48.267758,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "09110496100",
+          "24033980000"
+        ],
+        "outage": [
+          "24005452300",
+          "24510130100"
+        ],
+        "coverage": 48.267758,
+        "gain_pp": 0.0
+      },
+      "joint": {
+        "backup": [
+          "09110496100",
+          "24005452300"
+        ],
+        "outage": [
+          "24033802106",
+          "24033980000"
+        ],
+        "coverage": 50.878442,
+        "gain_pp": 2.610684
+      },
+      "retrospective": {
+        "backup": [
+          "24005452300",
+          "24033980000"
+        ],
+        "outage": [
+          "09110496100",
+          "09170142100"
+        ],
+        "coverage": 51.599973,
+        "gain_pp": 3.332215
+      }
+    }
+  },
+  {
+    "method": "Intact",
+    "radius": 15,
+    "access": "cross_border",
+    "weight": "equal",
+    "acs_optima": 1,
+    "coverage_range": [
+      57.557795,
+      57.557795
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "44003022202",
+          "44007000700"
+        ],
+        "coverage": 53.849841,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "10003000601",
+          "44007000700"
+        ],
+        "outage": [
+          "09110496100",
+          "10003014501"
+        ],
+        "coverage": 57.557795,
+        "gain_pp": 3.707954
+      },
+      "joint": {
+        "backup": [
+          "10003000601",
+          "44007000700"
+        ],
+        "outage": [
+          "09110496100",
+          "10003014501"
+        ],
+        "coverage": 57.557795,
+        "gain_pp": 3.707954
+      },
+      "retrospective": {
+        "backup": [
+          "10003014501",
+          "44007000700"
+        ],
+        "outage": [
+          "09110496100",
+          "10003000601"
+        ],
+        "coverage": 57.669419,
+        "gain_pp": 3.819579
+      }
+    }
+  },
+  {
+    "method": "Intact",
+    "radius": 15,
+    "access": "cross_border",
+    "weight": "pooled",
+    "acs_optima": 2,
+    "coverage_range": [
+      53.543632,
+      53.543632
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "24005452300",
+          "24510130100"
+        ],
+        "coverage": 48.748114,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "09110496100",
+          "09170142100"
+        ],
+        "outage": [
+          "24005452300",
+          "24510130100"
+        ],
+        "coverage": 48.748114,
+        "gain_pp": 0.0
+      },
+      "joint": {
+        "backup": [
+          "09110496100",
+          "24005452300"
+        ],
+        "outage": [
+          "09170142100",
+          "44007000700"
+        ],
+        "coverage": 53.543632,
+        "gain_pp": 4.795518
+      },
+      "retrospective": {
+        "backup": [
+          "09110496100",
+          "24005452300"
+        ],
+        "outage": [
+          "09170142100",
+          "44007000700"
+        ],
+        "coverage": 53.543632,
+        "gain_pp": 4.795518
+      }
+    }
+  },
+  {
+    "method": "Two losses",
+    "radius": 5,
+    "access": "local",
+    "weight": "equal",
+    "acs_optima": 1,
+    "coverage_range": [
+      31.269493,
+      31.269493
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "44007000101",
+          "44007000700"
+        ],
+        "coverage": 30.238723,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "10003000601",
+          "44007000700"
+        ],
+        "outage": [
+          "11001009204",
+          "11001010800"
+        ],
+        "coverage": 31.269493,
+        "gain_pp": 1.03077
+      },
+      "joint": {
+        "backup": [
+          "10003000601",
+          "44007000700"
+        ],
+        "outage": [
+          "11001009204",
+          "11001010800"
+        ],
+        "coverage": 31.269493,
+        "gain_pp": 1.03077
+      },
+      "retrospective": {
+        "backup": [
+          "11001009204",
+          "44007000700"
+        ],
+        "outage": [
+          "10003000601",
+          "33011001300"
+        ],
+        "coverage": 31.319863,
+        "gain_pp": 1.08114
+      }
+    }
+  },
+  {
+    "method": "Two losses",
+    "radius": 5,
+    "access": "local",
+    "weight": "pooled",
+    "acs_optima": 1,
+    "coverage_range": [
+      23.887591,
+      23.887591
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "24033980000",
+          "24510130100"
+        ],
+        "coverage": 22.35493,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "09170142100",
+          "24510130100"
+        ],
+        "outage": [
+          "09120070900",
+          "24033980000"
+        ],
+        "coverage": 23.887591,
+        "gain_pp": 1.532661
+      },
+      "joint": {
+        "backup": [
+          "09170142100",
+          "24510130100"
+        ],
+        "outage": [
+          "09120070900",
+          "24033980000"
+        ],
+        "coverage": 23.887591,
+        "gain_pp": 1.532661
+      },
+      "retrospective": {
+        "backup": [
+          "24033980000",
+          "24510130100"
+        ],
+        "outage": [
+          "09120070900",
+          "09170142100"
+        ],
+        "coverage": 24.130287,
+        "gain_pp": 1.775358
+      }
+    }
+  },
+  {
+    "method": "Two losses",
+    "radius": 5,
+    "access": "cross_border",
+    "weight": "equal",
+    "acs_optima": 1,
+    "coverage_range": [
+      31.430868,
+      31.430868
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "44007000101",
+          "44007000700"
+        ],
+        "coverage": 30.461039,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "10003000601",
+          "44007000700"
+        ],
+        "outage": [
+          "11001009204",
+          "11001010800"
+        ],
+        "coverage": 31.430868,
+        "gain_pp": 0.96983
+      },
+      "joint": {
+        "backup": [
+          "10003000601",
+          "44007000700"
+        ],
+        "outage": [
+          "11001009204",
+          "11001010800"
+        ],
+        "coverage": 31.430868,
+        "gain_pp": 0.96983
+      },
+      "retrospective": {
+        "backup": [
+          "11001009204",
+          "44007000700"
+        ],
+        "outage": [
+          "10003000601",
+          "33011001300"
+        ],
+        "coverage": 31.542178,
+        "gain_pp": 1.08114
+      }
+    }
+  },
+  {
+    "method": "Two losses",
+    "radius": 5,
+    "access": "cross_border",
+    "weight": "pooled",
+    "acs_optima": 1,
+    "coverage_range": [
+      24.613233,
+      24.613233
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "24033980000",
+          "24510130100"
+        ],
+        "coverage": 23.080572,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "09170142100",
+          "24510130100"
+        ],
+        "outage": [
+          "09120070900",
+          "24033980000"
+        ],
+        "coverage": 24.613233,
+        "gain_pp": 1.532661
+      },
+      "joint": {
+        "backup": [
+          "09170142100",
+          "24510130100"
+        ],
+        "outage": [
+          "09120070900",
+          "24033980000"
+        ],
+        "coverage": 24.613233,
+        "gain_pp": 1.532661
+      },
+      "retrospective": {
+        "backup": [
+          "24033980000",
+          "24510130100"
+        ],
+        "outage": [
+          "09120070900",
+          "09170142100"
+        ],
+        "coverage": 24.767906,
+        "gain_pp": 1.687334
+      }
+    }
+  },
+  {
+    "method": "Two losses",
+    "radius": 10,
+    "access": "local",
+    "weight": "equal",
+    "acs_optima": 4,
+    "coverage_range": [
+      49.305885,
+      49.305885
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "44007000101",
+          "44007000700"
+        ],
+        "coverage": 45.512811,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "09110496100",
+          "33011001300"
+        ],
+        "outage": [
+          "44007000101",
+          "44007000700"
+        ],
+        "coverage": 45.512811,
+        "gain_pp": 0.0
+      },
+      "joint": {
+        "backup": [
+          "10003000601",
+          "44007000101"
+        ],
+        "outage": [
+          "09110496100",
+          "33011001300"
+        ],
+        "coverage": 49.305885,
+        "gain_pp": 3.793074
+      },
+      "retrospective": {
+        "backup": [
+          "10003000601",
+          "44007000101"
+        ],
+        "outage": [
+          "09110496100",
+          "33011001300"
+        ],
+        "coverage": 49.305885,
+        "gain_pp": 3.793074
+      }
+    }
+  },
+  {
+    "method": "Two losses",
+    "radius": 10,
+    "access": "local",
+    "weight": "pooled",
+    "acs_optima": 1,
+    "coverage_range": [
+      42.441942,
+      42.441942
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "24005452300",
+          "24510130100"
+        ],
+        "coverage": 39.481172,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "24033980000",
+          "24510130100"
+        ],
+        "outage": [
+          "09110496100",
+          "09170142100"
+        ],
+        "coverage": 42.441942,
+        "gain_pp": 2.96077
+      },
+      "joint": {
+        "backup": [
+          "24033980000",
+          "24510130100"
+        ],
+        "outage": [
+          "09110496100",
+          "09170142100"
+        ],
+        "coverage": 42.441942,
+        "gain_pp": 2.96077
+      },
+      "retrospective": {
+        "backup": [
+          "24033980000",
+          "24510130100"
+        ],
+        "outage": [
+          "09110496100",
+          "09170142100"
+        ],
+        "coverage": 42.441942,
+        "gain_pp": 2.96077
+      }
+    }
+  },
+  {
+    "method": "Two losses",
+    "radius": 10,
+    "access": "cross_border",
+    "weight": "equal",
+    "acs_optima": 4,
+    "coverage_range": [
+      49.444593,
+      49.444593
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "44007000101",
+          "44007000700"
+        ],
+        "coverage": 45.65152,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "09110496100",
+          "33011001300"
+        ],
+        "outage": [
+          "44007000101",
+          "44007000700"
+        ],
+        "coverage": 45.65152,
+        "gain_pp": 0.0
+      },
+      "joint": {
+        "backup": [
+          "10003000601",
+          "44007000101"
+        ],
+        "outage": [
+          "09110496100",
+          "33011001300"
+        ],
+        "coverage": 49.444593,
+        "gain_pp": 3.793074
+      },
+      "retrospective": {
+        "backup": [
+          "10003000601",
+          "44007000101"
+        ],
+        "outage": [
+          "09110496100",
+          "33011001300"
+        ],
+        "coverage": 49.444593,
+        "gain_pp": 3.793074
+      }
+    }
+  },
+  {
+    "method": "Two losses",
+    "radius": 10,
+    "access": "cross_border",
+    "weight": "pooled",
+    "acs_optima": 1,
+    "coverage_range": [
+      43.675677,
+      43.675677
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "24005452300",
+          "24510130100"
+        ],
+        "coverage": 39.806418,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "09110496100",
+          "24510130100"
+        ],
+        "outage": [
+          "09120070900",
+          "09170142100"
+        ],
+        "coverage": 43.675677,
+        "gain_pp": 3.869259
+      },
+      "joint": {
+        "backup": [
+          "09110496100",
+          "24510130100"
+        ],
+        "outage": [
+          "09120070900",
+          "09170142100"
+        ],
+        "coverage": 43.675677,
+        "gain_pp": 3.869259
+      },
+      "retrospective": {
+        "backup": [
+          "09110496100",
+          "24510130100"
+        ],
+        "outage": [
+          "09120070900",
+          "09170142100"
+        ],
+        "coverage": 43.675677,
+        "gain_pp": 3.869259
+      }
+    }
+  },
+  {
+    "method": "Two losses",
+    "radius": 15,
+    "access": "local",
+    "weight": "equal",
+    "acs_optima": 2,
+    "coverage_range": [
+      57.513206,
+      57.513206
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "44007000101",
+          "44007000700"
+        ],
+        "coverage": 53.007199,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "09110496100",
+          "33011001300"
+        ],
+        "outage": [
+          "44007000101",
+          "44007000700"
+        ],
+        "coverage": 53.007199,
+        "gain_pp": 0.0
+      },
+      "joint": {
+        "backup": [
+          "09110496100",
+          "44007000101"
+        ],
+        "outage": [
+          "09170142100",
+          "33011001300"
+        ],
+        "coverage": 57.513206,
+        "gain_pp": 4.506007
+      },
+      "retrospective": {
+        "backup": [
+          "09110496100",
+          "44007000101"
+        ],
+        "outage": [
+          "09170142100",
+          "33011001300"
+        ],
+        "coverage": 57.513206,
+        "gain_pp": 4.506007
+      }
+    }
+  },
+  {
+    "method": "Two losses",
+    "radius": 15,
+    "access": "local",
+    "weight": "pooled",
+    "acs_optima": 2,
+    "coverage_range": [
+      50.336562,
+      50.336562
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "24005452300",
+          "24510130100"
+        ],
+        "coverage": 47.725878,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "09110496100",
+          "24033980000"
+        ],
+        "outage": [
+          "24005452300",
+          "24510130100"
+        ],
+        "coverage": 47.725878,
+        "gain_pp": 0.0
+      },
+      "joint": {
+        "backup": [
+          "09110496100",
+          "24005452300"
+        ],
+        "outage": [
+          "24033802106",
+          "24033980000"
+        ],
+        "coverage": 50.336562,
+        "gain_pp": 2.610684
+      },
+      "retrospective": {
+        "backup": [
+          "24005452300",
+          "24033980000"
+        ],
+        "outage": [
+          "09110496100",
+          "09170142100"
+        ],
+        "coverage": 51.058094,
+        "gain_pp": 3.332215
+      }
+    }
+  },
+  {
+    "method": "Two losses",
+    "radius": 15,
+    "access": "cross_border",
+    "weight": "equal",
+    "acs_optima": 2,
+    "coverage_range": [
+      57.830837,
+      57.830837
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "44007000101",
+          "44007000700"
+        ],
+        "coverage": 53.32483,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "09110496100",
+          "33011001300"
+        ],
+        "outage": [
+          "44007000101",
+          "44007000700"
+        ],
+        "coverage": 53.32483,
+        "gain_pp": 0.0
+      },
+      "joint": {
+        "backup": [
+          "09110496100",
+          "44007000101"
+        ],
+        "outage": [
+          "09170142100",
+          "33011001300"
+        ],
+        "coverage": 57.830837,
+        "gain_pp": 4.506007
+      },
+      "retrospective": {
+        "backup": [
+          "09110496100",
+          "44007000101"
+        ],
+        "outage": [
+          "09170142100",
+          "33011001300"
+        ],
+        "coverage": 57.830837,
+        "gain_pp": 4.506007
+      }
+    }
+  },
+  {
+    "method": "Two losses",
+    "radius": 15,
+    "access": "cross_border",
+    "weight": "pooled",
+    "acs_optima": 2,
+    "coverage_range": [
+      53.084124,
+      53.084124
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "24005452300",
+          "24510130100"
+        ],
+        "coverage": 48.22768,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "09110496100",
+          "09170142100"
+        ],
+        "outage": [
+          "24005452300",
+          "24510130100"
+        ],
+        "coverage": 48.22768,
+        "gain_pp": 0.0
+      },
+      "joint": {
+        "backup": [
+          "09110496100",
+          "24005452300"
+        ],
+        "outage": [
+          "09120070900",
+          "09170142100"
+        ],
+        "coverage": 53.084124,
+        "gain_pp": 4.856443
+      },
+      "retrospective": {
+        "backup": [
+          "09110496100",
+          "24005452300"
+        ],
+        "outage": [
+          "09120070900",
+          "09170142100"
+        ],
+        "coverage": 53.084124,
+        "gain_pp": 4.856443
+      }
+    }
+  },
+  {
+    "method": "Three radii",
+    "radius": 5,
+    "access": "local",
+    "weight": "equal",
+    "acs_optima": 1,
+    "coverage_range": [
+      32.110714,
+      32.110714
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "44007000101",
+          "44007000700"
+        ],
+        "coverage": 30.283444,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "11001009204",
+          "44007000700"
+        ],
+        "outage": [
+          "10003014501",
+          "33011001300"
+        ],
+        "coverage": 32.110714,
+        "gain_pp": 1.82727
+      },
+      "joint": {
+        "backup": [
+          "11001009204",
+          "44007000700"
+        ],
+        "outage": [
+          "10003014501",
+          "33011001300"
+        ],
+        "coverage": 32.110714,
+        "gain_pp": 1.82727
+      },
+      "retrospective": {
+        "backup": [
+          "11001009204",
+          "44007000700"
+        ],
+        "outage": [
+          "10003014501",
+          "33011001300"
+        ],
+        "coverage": 32.110714,
+        "gain_pp": 1.82727
+      }
+    }
+  },
+  {
+    "method": "Three radii",
+    "radius": 5,
+    "access": "local",
+    "weight": "pooled",
+    "acs_optima": 2,
+    "coverage_range": [
+      24.617948,
+      24.625838
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "24510080200",
+          "24510150300"
+        ],
+        "coverage": 23.854685,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "09120071600",
+          "09170142100"
+        ],
+        "outage": [
+          "24510080200",
+          "24510150300"
+        ],
+        "coverage": 23.854685,
+        "gain_pp": 0.0
+      },
+      "joint": {
+        "backup": [
+          "09120071600",
+          "24510080200"
+        ],
+        "outage": [
+          "24033805601",
+          "24510150300"
+        ],
+        "coverage": 24.617948,
+        "gain_pp": 0.763263
+      },
+      "retrospective": {
+        "backup": [
+          "24033805601",
+          "24510150300"
+        ],
+        "outage": [
+          "09120071600",
+          "24510080200"
+        ],
+        "coverage": 24.723691,
+        "gain_pp": 0.869005
+      }
+    }
+  },
+  {
+    "method": "Three radii",
+    "radius": 5,
+    "access": "cross_border",
+    "weight": "equal",
+    "acs_optima": 1,
+    "coverage_range": [
+      32.646153,
+      32.646153
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "44007000101",
+          "44007000700"
+        ],
+        "coverage": 30.818883,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "11001009204",
+          "44007000700"
+        ],
+        "outage": [
+          "10003014501",
+          "33011001300"
+        ],
+        "coverage": 32.646153,
+        "gain_pp": 1.82727
+      },
+      "joint": {
+        "backup": [
+          "11001009204",
+          "44007000700"
+        ],
+        "outage": [
+          "10003014501",
+          "33011001300"
+        ],
+        "coverage": 32.646153,
+        "gain_pp": 1.82727
+      },
+      "retrospective": {
+        "backup": [
+          "11001009204",
+          "44007000700"
+        ],
+        "outage": [
+          "10003014501",
+          "33011001300"
+        ],
+        "coverage": 32.646153,
+        "gain_pp": 1.82727
+      }
+    }
+  },
+  {
+    "method": "Three radii",
+    "radius": 5,
+    "access": "cross_border",
+    "weight": "pooled",
+    "acs_optima": 2,
+    "coverage_range": [
+      25.368621,
+      25.376512
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "24510080200",
+          "24510150300"
+        ],
+        "coverage": 24.548096,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "09120071600",
+          "09170142100"
+        ],
+        "outage": [
+          "24510080200",
+          "24510150300"
+        ],
+        "coverage": 24.548096,
+        "gain_pp": 0.0
+      },
+      "joint": {
+        "backup": [
+          "09120071600",
+          "24510080200"
+        ],
+        "outage": [
+          "24033805601",
+          "24510150300"
+        ],
+        "coverage": 25.368621,
+        "gain_pp": 0.820525
+      },
+      "retrospective": {
+        "backup": [
+          "24033805601",
+          "24510150300"
+        ],
+        "outage": [
+          "09120071600",
+          "24510080200"
+        ],
+        "coverage": 25.417102,
+        "gain_pp": 0.869005
+      }
+    }
+  },
+  {
+    "method": "Three radii",
+    "radius": 10,
+    "access": "local",
+    "weight": "equal",
+    "acs_optima": 4,
+    "coverage_range": [
+      48.810493,
+      48.993259
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "44007000101",
+          "44007000700"
+        ],
+        "coverage": 45.652795,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "10003014501",
+          "33011001300"
+        ],
+        "outage": [
+          "44007000101",
+          "44007000700"
+        ],
+        "coverage": 45.652795,
+        "gain_pp": 0.0
+      },
+      "joint": {
+        "backup": [
+          "10003014501",
+          "44007000101"
+        ],
+        "outage": [
+          "10003000601",
+          "10003002600"
+        ],
+        "coverage": 48.993259,
+        "gain_pp": 3.340465
+      },
+      "retrospective": {
+        "backup": [
+          "10003014501",
+          "44007000101"
+        ],
+        "outage": [
+          "10003000601",
+          "10003002600"
+        ],
+        "coverage": 48.993259,
+        "gain_pp": 3.340465
+      }
+    }
+  },
+  {
+    "method": "Three radii",
+    "radius": 10,
+    "access": "local",
+    "weight": "pooled",
+    "acs_optima": 2,
+    "coverage_range": [
+      41.780457,
+      41.780457
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "24510080200",
+          "24510150300"
+        ],
+        "coverage": 38.951632,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "09110500100",
+          "24033805601"
+        ],
+        "outage": [
+          "24510080200",
+          "24510150300"
+        ],
+        "coverage": 38.951632,
+        "gain_pp": 0.0
+      },
+      "joint": {
+        "backup": [
+          "24033805601",
+          "24510080200"
+        ],
+        "outage": [
+          "09110500100",
+          "24033802106"
+        ],
+        "coverage": 41.780457,
+        "gain_pp": 2.828825
+      },
+      "retrospective": {
+        "backup": [
+          "24033805601",
+          "24510080200"
+        ],
+        "outage": [
+          "09110500100",
+          "24033802106"
+        ],
+        "coverage": 41.780457,
+        "gain_pp": 2.828825
+      }
+    }
+  },
+  {
+    "method": "Three radii",
+    "radius": 10,
+    "access": "cross_border",
+    "weight": "equal",
+    "acs_optima": 4,
+    "coverage_range": [
+      48.91076,
+      49.122192
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "44007000101",
+          "44007000700"
+        ],
+        "coverage": 45.781727,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "10003014501",
+          "33011001300"
+        ],
+        "outage": [
+          "44007000101",
+          "44007000700"
+        ],
+        "coverage": 45.781727,
+        "gain_pp": 0.0
+      },
+      "joint": {
+        "backup": [
+          "10003014501",
+          "44007000101"
+        ],
+        "outage": [
+          "10003000601",
+          "10003002600"
+        ],
+        "coverage": 49.122192,
+        "gain_pp": 3.340465
+      },
+      "retrospective": {
+        "backup": [
+          "10003014501",
+          "44007000101"
+        ],
+        "outage": [
+          "10003000601",
+          "10003002600"
+        ],
+        "coverage": 49.122192,
+        "gain_pp": 3.340465
+      }
+    }
+  },
+  {
+    "method": "Three radii",
+    "radius": 10,
+    "access": "cross_border",
+    "weight": "pooled",
+    "acs_optima": 2,
+    "coverage_range": [
+      42.679204,
+      42.679204
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "24510080200",
+          "24510150300"
+        ],
+        "coverage": 39.24884,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "09110500100",
+          "09170142100"
+        ],
+        "outage": [
+          "24510080200",
+          "24510150300"
+        ],
+        "coverage": 39.24884,
+        "gain_pp": 0.0
+      },
+      "joint": {
+        "backup": [
+          "09110500100",
+          "24510080200"
+        ],
+        "outage": [
+          "09120071600",
+          "09170142100"
+        ],
+        "coverage": 42.679204,
+        "gain_pp": 3.430364
+      },
+      "retrospective": {
+        "backup": [
+          "09110500100",
+          "24510080200"
+        ],
+        "outage": [
+          "09120071600",
+          "09170142100"
+        ],
+        "coverage": 42.679204,
+        "gain_pp": 3.430364
+      }
+    }
+  },
+  {
+    "method": "Three radii",
+    "radius": 15,
+    "access": "local",
+    "weight": "equal",
+    "acs_optima": 2,
+    "coverage_range": [
+      57.206851,
+      57.206851
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "44007000101",
+          "44007000700"
+        ],
+        "coverage": 56.108289,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "09110500100",
+          "33011001300"
+        ],
+        "outage": [
+          "44007000101",
+          "44007000700"
+        ],
+        "coverage": 56.108289,
+        "gain_pp": 0.0
+      },
+      "joint": {
+        "backup": [
+          "09110500100",
+          "44007000101"
+        ],
+        "outage": [
+          "09170142100",
+          "33011001300"
+        ],
+        "coverage": 57.206851,
+        "gain_pp": 1.098562
+      },
+      "retrospective": {
+        "backup": [
+          "09110500100",
+          "44007000101"
+        ],
+        "outage": [
+          "09170142100",
+          "33011001300"
+        ],
+        "coverage": 57.206851,
+        "gain_pp": 1.098562
+      }
+    }
+  },
+  {
+    "method": "Three radii",
+    "radius": 15,
+    "access": "local",
+    "weight": "pooled",
+    "acs_optima": 2,
+    "coverage_range": [
+      50.374724,
+      50.374724
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "24510080200",
+          "24510150300"
+        ],
+        "coverage": 47.382117,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "09110500100",
+          "09170142100"
+        ],
+        "outage": [
+          "24510080200",
+          "24510150300"
+        ],
+        "coverage": 47.382117,
+        "gain_pp": 0.0
+      },
+      "joint": {
+        "backup": [
+          "09110500100",
+          "24510080200"
+        ],
+        "outage": [
+          "24033802106",
+          "24033805601"
+        ],
+        "coverage": 50.374724,
+        "gain_pp": 2.992607
+      },
+      "retrospective": {
+        "backup": [
+          "24033802106",
+          "24510080200"
+        ],
+        "outage": [
+          "09110500100",
+          "09170142100"
+        ],
+        "coverage": 50.643805,
+        "gain_pp": 3.261688
+      }
+    }
+  },
+  {
+    "method": "Three radii",
+    "radius": 15,
+    "access": "cross_border",
+    "weight": "equal",
+    "acs_optima": 2,
+    "coverage_range": [
+      57.465444,
+      57.465444
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "44007000101",
+          "44007000700"
+        ],
+        "coverage": 56.422933,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "09110500100",
+          "33011001300"
+        ],
+        "outage": [
+          "44007000101",
+          "44007000700"
+        ],
+        "coverage": 56.422933,
+        "gain_pp": 0.0
+      },
+      "joint": {
+        "backup": [
+          "09110500100",
+          "44007000101"
+        ],
+        "outage": [
+          "10003014501",
+          "33011001300"
+        ],
+        "coverage": 57.465444,
+        "gain_pp": 1.042511
+      },
+      "retrospective": {
+        "backup": [
+          "09110500100",
+          "44007000101"
+        ],
+        "outage": [
+          "10003014501",
+          "33011001300"
+        ],
+        "coverage": 57.465444,
+        "gain_pp": 1.042511
+      }
+    }
+  },
+  {
+    "method": "Three radii",
+    "radius": 15,
+    "access": "cross_border",
+    "weight": "pooled",
+    "acs_optima": 2,
+    "coverage_range": [
+      52.725326,
+      52.725326
+    ],
+    "results": {
+      "baseline": {
+        "backup": [],
+        "outage": [
+          "24510080200",
+          "24510150300"
+        ],
+        "coverage": 47.875351,
+        "gain_pp": 0.0
+      },
+      "top_single_losses": {
+        "backup": [
+          "09110500100",
+          "09170142100"
+        ],
+        "outage": [
+          "24510080200",
+          "24510150300"
+        ],
+        "coverage": 47.875351,
+        "gain_pp": 0.0
+      },
+      "joint": {
+        "backup": [
+          "09110500100",
+          "24510080200"
+        ],
+        "outage": [
+          "09120071600",
+          "09170142100"
+        ],
+        "coverage": 52.725326,
+        "gain_pp": 4.849975
+      },
+      "retrospective": {
+        "backup": [
+          "09110500100",
+          "24510080200"
+        ],
+        "outage": [
+          "09120071600",
+          "09170142100"
+        ],
+        "coverage": 52.725326,
+        "gain_pp": 4.849975
+      }
+    }
+  }
+]

@@ -37,6 +37,20 @@
 <aside role="status" aria-atomic="true"><strong id="shared-best">Three radii leads at 45.65%, 0.14 points ahead of Two losses.</strong>
 <p id="shared-scope">Each jurisdiction has the same weight. Pooling need instead puts Intact first at 39.76%.</p></aside>
 <p class="shared-hint">The labels describe how sites were selected. Intact prioritizes coverage with all sites open. Two losses protects against a local pair of closures at 10 km. Three radii protects against local pairs at 5, 10 and 15 km.</p>
+<section id="backup" aria-labelledby="backup-title" hidden>
+<p class="kicker">Two standby units · Two closures</p>
+<h3 id="backup-title">Which sites should get backup capacity?</h3>
+<p id="backup-context" class="shared-hint"></p>
+<table>
+<caption>Worst remaining coverage after protecting two of the 40 sites</caption>
+<thead><tr><th scope="col">Plan</th><th scope="col">No backup</th><th scope="col">By single loss</th><th scope="col">By joint loss</th><th scope="col">Hindsight</th></tr></thead>
+<tbody id="backup-data"></tbody></table>
+<p id="backup-note" role="status" aria-atomic="true"></p>
+<p class="shared-hint">We chose backups using ACS poverty counts and froze the sites before testing CDC transportation need. Hindsight chooses with CDC data. The model assumes both backups work.</p>
+<nav class="links" aria-label="Backup evidence"><a href="backup.json" download>All backup locations ↓</a>
+<a href="https://github.com/limingrui679-design/high-stakes-analytics-decision-lab/blob/main/transfer/BACKUP.md">How the pairs were chosen ↗</a></nav>
+</section>
+<p id="backup-hint" class="shared-hint" hidden></p>
 <details><summary>Why do the rankings change?</summary>
 <p>Each tract contributes its adult population multiplied by the CDC estimate of transportation hardship. Equal regions averages eight coverage rates. Pooled need divides all covered need by total need. Larger concentrations of need carry more weight in the pooled comparison.</p>
 <p>Repeated region codes indicate two sites in the same jurisdiction. We examine every possible closure pair for each plan and show one worst combination. The download lists tract codes and tie counts. These are hypothetical locations, and straight-line distance stands in for access.</p>
