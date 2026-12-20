@@ -16,6 +16,8 @@ After the worst pair of closures, a plan protecting 95% of the best intact ACS s
 
 At 10 km, closing two sites in each of eight jurisdictions leaves the intact plan covering 24.77% of regional need and the two-loss plan covering 28.70%. Three jurisdictions gain and five tie. [Methods and results](transfer/README.md)
 
+[**Where should two backups go?**](https://limingrui679-design.github.io/high-stakes-analytics-decision-lab/demo/transfer.html#backup) For the two-loss plan at 10 km, protecting shared catchments raises average worst-case coverage from 45.51% to 49.31%. Choosing the two largest single losses leaves it unchanged. [See the ACS selection and PLACES test](transfer/BACKUP.md).
+
 [**What if only two sites close across all 40?**](https://limingrui679-design.github.io/high-stakes-analytics-decision-lab/demo/transfer.html#shared) With equal weight per region, the three-radius plan leads at 45.65%, just ahead of the two-loss plan at 45.51%. Pool all modeled need and the intact plan leads at 39.76%. [Compare all 821 closure sets per plan](transfer/SHARED.md).
 
 ## Explore the evidence

@@ -81,3 +81,10 @@ aside{padding:12px}
 .shared .links{margin-bottom:0}
 @media(max-width:900px){.shared-split{grid-template-columns:1fr;gap:16px}.shared-controls{grid-template-columns:1fr 1fr}}
 @media(max-width:510px){.shared-controls{grid-template-columns:1fr}.shared-row{grid-template-columns:85px minmax(0,1fr) 54px;gap:7px;font-size:14px}}
+
+#backup{margin:22px 0;padding:20px 0;border-block:1px solid #b4c7c4;scroll-margin-top:24px}
+#backup h3{font-size:clamp(20px,3vw,26px);margin:0;line-height:1.25}
+#backup td:nth-child(4){font-weight:750;color:#135349;background:#e6f4ed}
+#backup-note{margin:16px 0 0;font-weight:600}
+#backup .links{justify-content:flex-start}
+#backup table{font-variant-numeric:tabular-nums}

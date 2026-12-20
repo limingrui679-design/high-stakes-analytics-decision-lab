@@ -43,6 +43,61 @@ function sharedView(report, radius, budget, weight, access) {
     column: budget > 2 ? "Remaining" : "Sites by region"};
 }
 
+function backupView(rows, radius, weight, access) {
+  const chosen = rows.filter(p => p.radius === radius && p.access === access && p.weight === weight);
+  const values = ["Intact", "Two losses", "Three radii"].map(method => {
+    const matches = chosen.filter(p => p.method === method);
+    if (matches.length !== 1) throw Error("Missing backup comparison");
+    const {baseline, top_single_losses: single, joint, retrospective: best} = matches[0].results;
+    const scores = [baseline, single, joint, best].map(s => s.coverage);
+    if (!scores.every(x => Number.isFinite(x) && x >= baseline.coverage &&
+      x <= best.coverage && x >= 0 && x <= 100)) throw Error("Invalid coverage");
+    return {method, scores, gain: joint.coverage - single.coverage};
+  });
+  const context = [radius + " km", weight === "equal" ? "Equal regions" : "Pooled need",
+    access === "local" ? "Home region only" : "Across borders"].join(" · ");
+  const top = [...values].sort((a,b) => b.gain - a.gain)[0];
+  const note = top.gain > 0 ? "Largest gain over individual protection · " + top.method +
+    " gains " + top.gain.toFixed(2) + " percentage points." :
+    "Both backup rules deliver the same coverage in all three plans.";
+  return {values, context, note};
+}
+
+function showBackups(data, radius, budget, weight, access) {
+  const panel = document.getElementById("backup");
+  const hint = document.getElementById("backup-hint");
+  panel.hidden = true;
+  hint.hidden = false;
+  if (budget !== 2 || !data) {
+    hint.textContent = budget !== 2 ? "Select up to 2 closures to compare backup locations." :
+      "Backup comparisons are unavailable. The network table above still works.";
+    return;
+  }
+  try {
+    const result = backupView(data,radius,weight,access);
+    document.getElementById("backup-context").textContent = result.context;
+    const names = ["No backup","By single loss","By joint loss","Hindsight"];
+    document.getElementById("backup-data").replaceChildren(...result.values.map(row => {
+      const tr = document.createElement("tr");
+      const label = document.createElement("th");
+      label.scope = "row";
+      label.textContent = row.method;
+      tr.append(label);
+      row.scores.forEach((score,i) => {
+        const td = tr.insertCell();
+        td.dataset.name = names[i];
+        td.textContent = score.toFixed(2) + "%";
+      });
+      return tr;
+    }));
+    document.getElementById("backup-note").textContent = result.note;
+    hint.hidden = true;
+    panel.hidden = false;
+  } catch {
+    hint.textContent = "No verified backup comparison for this selection.";
+  }
+}
+
 async function loadNetwork() {
   const read = id => document.getElementById(id);
   const [radius, closures, weight, access] = ["radius","closures","weight","access"].map(read);
@@ -52,6 +107,7 @@ async function loadNetwork() {
     const response = await fetch("shared.json");
     if (!response.ok) throw Error(response.status);
     const report = await response.json();
+    let backupData;
     for (let n = 3; n <= 16; n++) {
       closures.add(new Option(n === 16 ? "16 · Two in each" : "Up to " + n, String(n)));
     }
@@ -77,6 +133,7 @@ async function loadNetwork() {
       read("budget-help").textContent = view.help;
       read("shared-best").textContent = view.first;
       read("shared-scope").textContent = view.other;
+      showBackups(backupData, Number(radius.value), Number(closures.value),weight.value,access.value);
     }
     function restore() {
       const url = new URL(location.href);
@@ -99,9 +156,18 @@ async function loadNetwork() {
       });
     }
     window.addEventListener("popstate",restore);
+    const jump = location.hash === "#backup";
+    try {
+      const extra = await fetch("backup.json");
+      if (extra.ok) backupData = await extra.json();
+    } catch { backupData = null; }
+    draw();
+    if (jump && location.hash === "#backup" && !read("backup").hidden) {
+      read("backup").scrollIntoView();
+    }
   } catch {
     read("budget-help").textContent = "Showing the 10 km comparison. Open the live explorer to change assumptions or download the network results below.";
   }
 }
 if (typeof document !== "undefined") loadNetwork();
-if (typeof module !== "undefined") module.exports={sharedView};
+if (typeof module !== "undefined") module.exports={sharedView,backupView};

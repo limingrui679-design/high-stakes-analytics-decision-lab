@@ -46,3 +46,25 @@ test("unsupported scenarios cannot silently display a local calculation",()=>{
     assert.throws(()=>sharedView(report,...input));
   }
 });
+
+test("standby decisions keep the original baseline across all 36 plans",()=>{
+  const {backupView}=require("../demo/shared.js");
+  const raw=require("./backup.json");
+  assert.deepEqual(raw,require("../demo/backup.json"));
+  let wins=0,ties=0,gaps=0;
+  for(const radius of [5,10,15]) for(const weight of ["equal","pooled"]) {
+    for(const access of ["local","cross_border"]) {
+      const data=backupView(raw,radius,weight,access);
+      const prior=sharedView(report,radius,2,weight,access);
+      for(const {method,scores,gain} of data.values) {
+        assert.equal(scores[0],prior.rows.find(r=>r.name===method).covered);
+        if(gain>0) wins++;
+        if(gain===0) ties++;
+        if(scores[3]>scores[2]) gaps++;
+      }
+    }
+  }
+  assert.deepEqual([wins,ties,gaps],[18,18,12]);
+  assert.throws(()=>backupView(raw.slice(1),5,"equal","local"));
+  assert.throws(()=>backupView([...raw,...raw],10,"pooled","cross_border"));
+});

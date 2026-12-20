@@ -51,7 +51,7 @@ jobs:
         run: python -m pip install --requirement requirements-dev.txt
       - name: Run Ruff
         run: >-
-          ruff check scripts tests transfer/shared.py transfer/test_shared.py
+          ruff check scripts tests transfer/shared.py transfer/test_shared.py transfer/backup.py transfer/test_backup.py
           examples/real-data-cases/projects/_shared/safe_external_io.py
           examples/real-data-cases/projects/_shared/applied_*.py
           examples/real-data-cases/projects/*/study.py
@@ -94,6 +94,8 @@ jobs:
         run: |
           python -m transfer.shared --check
           python -m unittest transfer.test_shared
+          python3 -m transfer.backup --check
+          python3 -m unittest transfer.test_backup
           node --test transfer/shared.test.cjs
       - name: Rebuild and compare all thirty projects
         run: python scripts/verify_portfolio_reproducibility.py
